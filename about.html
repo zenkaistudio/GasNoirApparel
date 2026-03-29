@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Gas Noir</title>
+  <meta name="description" content="Based in Mississauga, Ontario. Vintage rework streetwear. We transform old garments into timeless pieces.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       NAV
+  ═══════════════════════════════════ -->
+  <nav class="nav scrolled" id="mainNav">
+    <a class="nav__logo" href="index.html">Gas Noir</a>
+    <ul class="nav__links">
+      <li><a href="index.html#models">Shop</a></li>
+      <li><a href="index.html#one-of-ones">1 of 1's</a></li>
+      <li><a href="index.html#flatlay">Flat Lays</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+       ABOUT VIDEO
+  ═══════════════════════════════════ -->
+  <section class="about-hero">
+    <div class="about-hero__video-wrap">
+      <video
+        id="aboutVideo"
+        class="about-hero__video"
+        src="../About us vid.mp4"
+        preload="metadata"
+        playsinline
+      ></video>
+
+      <!-- Click-to-play overlay -->
+      <div class="video-overlay" id="videoOverlay">
+        <div class="play-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Mute toggle -->
+      <div class="hero__controls">
+        <button class="hero__btn" id="aboutMuteBtn" title="Mute">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       BRAND STORY
+  ═══════════════════════════════════ -->
+  <section class="about-story">
+    <div>
+      <h1 class="about-story__heading">About<br>Gas&nbsp;Noir</h1>
+    </div>
+
+    <div class="about-story__body">
+      <p>
+        <strong>Based in Mississauga, Ontario,</strong> our brand is rooted in streetwear culture and driven by the art of vintage rework. We transform old garments into timeless pieces — giving forgotten clothing a second life through intention, creativity, and design.
+      </p>
+
+      <div class="about-divider"></div>
+
+      <p>
+        We believe fashion should stand for more than trends. Through recycling and reworking vintage pieces, we promote sustainability, educate our community on conscious consumption, and prove that great style doesn't expire.
+      </p>
+
+      <p>
+        Alongside our reworked vintage, we design original products built from the ground up — crafted with the same focus on quality, purpose, and longevity. Whether reimagined or newly created, every piece reflects our commitment to timeless design.
+      </p>
+
+      <div class="about-divider"></div>
+
+      <p>
+        Our foundation is built on the people around us. The community and culture that shaped us inspire every drop. This is more than fashion — it's expression, identity, and a way of life.
+      </p>
+
+      <p>
+        <strong>More than clothing. It's a lifestyle.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer>
+    <div class="footer">
+      <div class="footer__brand">
+        <div class="footer__logo">Gas Noir</div>
+        <p class="footer__tagline">Based in Mississauga, Ontario. Vintage rework streetwear. Timeless pieces, second lives.</p>
+        <a class="footer__social" href="https://instagram.com/gas.noir" target="_blank" rel="noopener">@gas.noir</a>
+      </div>
+
+      <div class="footer__nav-group">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#models">New Arrivals</a></li>
+          <li><a href="index.html#one-of-ones">1 of 1's</a></li>
+          <li><a href="index.html#flatlay">Flat Lays</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__nav-group">
+        <h4>Brand</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="https://instagram.com/gas.noir" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2024 Gas Noir. All rights reserved.</span>
+      <span class="footer__copy">Mississauga, Ontario</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
